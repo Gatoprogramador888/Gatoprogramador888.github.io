@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.Nexthezia.SupermarkertRun",
+      "sha256_cert_fingerprints":
+        ["77:9B:71:70:48:EA:1A:4A:89:17:A6:D0:FD:9A:33:A4:FC:63:4F:C2:4F:B9:7C:9B:2D:4D:D4:E8:ED:DC:FE:E3"]
+    }
+  }
+]
